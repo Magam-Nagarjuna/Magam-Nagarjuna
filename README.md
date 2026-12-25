@@ -57,31 +57,23 @@ I am a Computer Science Engineering undergraduate graduating in 2027, passionate
 
 ## Featured Projects
 
-### FinCore — Digital Banking Platform
+| Project | Description | Tech Stack |
+|---|---|---|
+| [FinCore](https://github.com/Magam-Nagarjuna/Secure-Digital-Banking-Platform-with-Transaction-Management-System) | Digital banking and transaction management | Java, Spring Boot, React, MySQL |
+| [StakFlow](https://github.com/Magam-Nagarjuna/StakFlow_WorkFlow_Management) | Smart inventory and stock management | Java, Spring Boot, React, PostgreSQL |
+| [FlowCraft](https://github.com/Magam-Nagarjuna/FlowCraft) | Interactive visual workflow builder | React, TypeScript, Supabase |
+| [FinPilot AI](https://github.com/Magam-Nagarjuna/FinPilot-AI) | Personal financial intelligence platform | Python, FastAPI, React, PostgreSQL |
+| [Sales Analytics](https://github.com/Magam-Nagarjuna/sales-analytics-platform) | Multi-tenant business analytics SaaS | Java, Spring Boot, React, MySQL |
+| [Salary Prediction](https://github.com/Magam-Nagarjuna/Salary_Prediction) | ML-powered employee salary prediction | Python, Flask, Scikit-learn |
 
-A role-based banking application supporting customer onboarding, account management, transactions and loan processing.
+### Live Applications
 
-**Tech Stack:** Java, Spring Boot, React, MySQL, Spring Security
+- [StakFlow](https://stakflow-psi.vercel.app/)
+- [Salary Prediction](https://salary-predict-ai.onrender.com/)
 
-### StakFlow — Smart Inventory & Stock Management
 
-A full-stack inventory platform featuring product management, supplier purchases, sales tracking, transactional stock operations and analytical dashboards.
 
-**Tech Stack:** Java, Spring Boot, React, TypeScript, PostgreSQL, Docker
 
-[View Repository](https://github.com/Magam-Nagarjuna/StakFlow_WorkFlow_Management) | [Live Demo](https://stakflow-psi.vercel.app/)
-
-### FlowCraft — Visual Workflow Builder
-
-An interactive drag-and-drop workflow editor with custom nodes, workflow templates, automatic layout, cloud persistence and multiple export formats.
-
-**Tech Stack:** React, TypeScript, Zustand, React Flow, Supabase, PostgreSQL
-
-### FinPilot AI — Financial Intelligence Platform
-
-A financial management application featuring transaction tracking, financial analytics, goal management, dashboards and automated alerts.
-
-**Tech Stack:** React, TypeScript, Python, FastAPI, PostgreSQL
 
 ---
 

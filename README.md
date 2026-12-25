@@ -55,27 +55,20 @@ I am a Computer Science Engineering undergraduate graduating in 2027, passionate
 
 ---
 
+
 ## Featured Projects
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| [FinCore](https://github.com/Magam-Nagarjuna/Secure-Digital-Banking-Platform-with-Transaction-Management-System) | Digital banking and transaction management | Java, Spring Boot, React, MySQL |
-| [StakFlow](https://github.com/Magam-Nagarjuna/StakFlow_WorkFlow_Management) | Smart inventory and stock management | Java, Spring Boot, React, PostgreSQL |
-| [FlowCraft](https://github.com/Magam-Nagarjuna/FlowCraft) | Interactive visual workflow builder | React, TypeScript, Supabase |
-| [FinPilot AI](https://github.com/Magam-Nagarjuna/FinPilot-AI) | Personal financial intelligence platform | Python, FastAPI, React, PostgreSQL |
-| [Sales Analytics](https://github.com/Magam-Nagarjuna/sales-analytics-platform) | Multi-tenant business analytics SaaS | Java, Spring Boot, React, MySQL |
-| [Salary Prediction](https://github.com/Magam-Nagarjuna/Salary_Prediction) | ML-powered employee salary prediction | Python, Flask, Scikit-learn |
-
-### Live Applications
-
-- [StakFlow](https://stakflow-psi.vercel.app/)
-- [Salary Prediction](https://salary-predict-ai.onrender.com/)
-
-
-
-
+| Project | Description | Source Code | Live Demo |
+|---|---|---|---|
+| **FinCore** | Digital banking and transaction management platform | [GitHub](https://github.com/Magam-Nagarjuna/Secure-Digital-Banking-Platform-with-Transaction-Management-System) | — |
+| **StakFlow** | Smart inventory and stock management platform | [GitHub](https://github.com/Magam-Nagarjuna/StakFlow_WorkFlow_Management) | [Live Demo](https://stakflow-psi.vercel.app/) |
+| **FlowCraft** | Interactive visual workflow builder | [GitHub](https://github.com/Magam-Nagarjuna/FlowCraft) | [Live Demo](https://flow-craft-ruddy.vercel.app/) |
+| **FinPilot AI** | Personal financial intelligence platform | [GitHub](https://github.com/Magam-Nagarjuna/FinPilot-AI) | [Live Demo](https://fin-pilot-ai-pi.vercel.app/) |
+| **Sales Analytics** | Multi-tenant business analytics platform | [GitHub](https://github.com/Magam-Nagarjuna/sales-analytics-platform) | — |
+| **Salary Prediction** | Machine learning-powered salary prediction | [GitHub](https://github.com/Magam-Nagarjuna/Salary_Prediction) | [Live Demo](https://salary-predict-ai.onrender.com/) |
 
 ---
+
 
 ## Certifications & Achievements
 

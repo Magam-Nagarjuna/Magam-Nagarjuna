@@ -56,6 +56,7 @@ I am a Computer Science Engineering undergraduate graduating in 2027, passionate
 ---
 
 
+
 ## Featured Projects
 
 | Project | Description | Source Code | Live Demo |
@@ -68,6 +69,7 @@ I am a Computer Science Engineering undergraduate graduating in 2027, passionate
 | **Salary Prediction** | Machine learning-powered salary prediction | [GitHub](https://github.com/Magam-Nagarjuna/Salary_Prediction) | [Live Demo](https://salary-predict-ai.onrender.com/) |
 
 ---
+
 
 
 ## Certifications & Achievements
